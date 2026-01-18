@@ -1,0 +1,18 @@
+{
+  "products": [
+    {"id":1,"name":"Mobile","price":10000,"stock":15},
+    {"id":2,"name":"laptop","price":100000,"stock":10},
+    {"id":3,"name":"Mouse","price":5000,"stock":5}
+  ],
+  "orders": [
+    {
+  "id": 1,
+  "productId": 1,
+  "quantity": 3,
+  "totalAmount": 60000,
+  "status": "placed",
+  "createdAt": "2026-01-18"
+}
+
+  ]
+}
